@@ -22,7 +22,7 @@ int main() {
         exit(EXIT_FAILURE);
     }
 
-    const char *message = "Hello from sender!";
+    const char *message = "Hello from Phayuk!";
     if (mq_send(mq, message, strlen(message) + 1, 0) == -1) {
         perror("mq_send");
         exit(EXIT_FAILURE);

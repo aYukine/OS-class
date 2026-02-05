@@ -15,11 +15,11 @@ int main()
     const int SIZE = 4096;
 
     /* name of the shared memory object */
-    const char *name = "OS-pisey";
+    const char *name = "OS-phayuk";
 
     /* strings written to shared memory */
     const char *message_0 = "Hello";
-    const char *message_1 = "Pisey!";
+    const char *message_1 = " Phayuk!";
 
     /* shared memory file descriptor */
     int shm_fd;

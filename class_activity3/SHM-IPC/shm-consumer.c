@@ -8,7 +8,7 @@
 int main()
 {
     const int SIZE = 4096;
-    const char *name = "OS";
+    const char *name = "OS-phayuk";
     int shm_fd;
     void *ptr;
 
