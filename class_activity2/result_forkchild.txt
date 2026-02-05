@@ -1,7 +1,0 @@
-total 24
--rw-rw-r-- 1 ayukine ayukine   423 Jan 20 15:25 command_used_forkchild.txt
--rwxrwxr-x 1 ayukine ayukine 16176 Feb  5 19:47 forkchild
--rw-rw-r-- 1 ayukine ayukine   510 Jan 20 15:25 forkchild.c
--rw-rw-r-- 1 ayukine ayukine     0 Feb  5 19:51 result_forkchild.txt
-Parent process waiting for child...
-Child finished.
